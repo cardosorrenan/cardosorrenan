@@ -1,12 +1,11 @@
-### Hi 👋, I'm Renan Cardoso
+### Oi 👋, eu sou o Renan Cardoso
 
-- 🖥️ Senior Backend Engineer, mostly in Python (FastAPI, Django REST Framework)
-- 🔭 Currently building backend services for product & pricing data at **Grupo Boticário**
-- 🧩 6+ years shipping APIs, microservices and data pipelines in regulated domains: digital health, ESG/agribusiness, large-scale educational assessment
-- 💬 Ask me about async messaging (RabbitMQ, Redis), API/data architecture, or PostgreSQL/MongoDB at scale
-- 🎓 M.Sc. in Electrical and Computer Engineering (UFC) — research applied to digital health
+- 🖥️ Engenheiro Backend Sênior, principalmente em Python (FastAPI, Django REST Framework)
+- 🔭 Atualmente desenvolvendo serviços backend para dados de produto e preço no **Grupo Boticário**
+- 🧩 Mais de 6 anos entregando APIs, microsserviços e pipelines de dados em domínios regulados: saúde digital, ESG/agronegócio, avaliação educacional em larga escala
+- 💬 Pergunte sobre mensageria assíncrona (RabbitMQ, Redis), arquitetura de API/dados, ou PostgreSQL/MongoDB em escala
+- 🎓 Mestrado em Engenharia Elétrica e de Computação (UFC) — pesquisa aplicada à saúde digital
 - 🛠️ Python · Node.js · TypeScript · PostgreSQL · MongoDB · MySQL · Docker
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/cardosorrenan/)
-- 🟢 Open to backend / Python / senior software engineering roles
+- 📫 Me encontre no [LinkedIn](https://www.linkedin.com/in/cardosorrenan/)
 
-🇧🇷 [Leia em português](README.pt-BR.md)
+🇺🇸 [Read in English](README.en.md)
